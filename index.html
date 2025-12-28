@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ayush Gupta — AI/ML Engineer specializing in ML Systems, Computer Vision, and LLM Tooling. Building production-grade machine learning systems.">
+    <title>Ayush Gupta — AI/ML Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Side Navigation Dots -->
+    <nav class="side-nav" id="sideNav">
+        <a href="#hero" class="side-nav-dot active" data-section="hero"></a>
+        <a href="#about" class="side-nav-dot" data-section="about"></a>
+        <a href="#experience" class="side-nav-dot" data-section="experience"></a>
+        <a href="#projects" class="side-nav-dot" data-section="projects"></a>
+        <a href="#skills" class="side-nav-dot" data-section="skills"></a>
+        <a href="#achievements" class="side-nav-dot" data-section="achievements"></a>
+        <a href="#github" class="side-nav-dot" data-section="github"></a>
+    </nav>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">AG</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#github">GitHub</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="pulse"></span>
+                Open to opportunities
+            </div>
+            <h1 class="hero-title reveal-up delay-1">
+                <span class="hero-name">Ayush Gupta</span>
+                <span class="hero-role">AI / ML Engineer</span>
+            </h1>
+            <p class="hero-subtitle reveal-up delay-2">
+                Building production ML systems that ship. Focused on computer vision,
+                time-series forecasting, and LLM-powered tooling.
+            </p>
+            <div class="hero-cta reveal-up delay-3">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://github.com/Ayuga01" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                    GitHub
+                </a>
+                <a href="https://drive.google.com/file/d/1ac9xsWQY7GbdzYwrHf4YDIjWlhpzZ_IE/view?usp=sharing"
+                    target="_blank" rel="noopener" class="btn btn-secondary">Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card reveal-up delay-1">
+                    <h3>Background</h3>
+                    <p>AI Intern experience building production ML systems with measurable impact. Currently pursuing
+                        B.Tech in Mechanical Engineering with AI/ML Minor at KNIT — bringing engineering rigor to
+                        machine learning.</p>
+                    <p>Selected for <strong>Amazon ML Summer School 2025</strong> — deep learning, NLP, computer vision,
+                        and probabilistic models. I focus on systems that ship, not just models that train.</p>
+                </div>
+                <div class="about-card reveal-up delay-2">
+                    <h3>Quick Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value">3+</div>
+                            <div class="stat-label">Projects Shipped</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">4+</div>
+                            <div class="stat-label">ML Certifications</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">8.8</div>
+                            <div class="stat-label">CGPA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Experience</span>
+                <h2 class="section-title">Where I've Worked</h2>
+            </div>
+
+            <div class="experience-card reveal-up delay-1">
+                <div class="exp-header">
+                    <div>
+                        <h3 class="exp-role">AI Intern</h3>
+                        <p class="exp-company">Infosys Springboard</p>
+                    </div>
+                    <span class="exp-badge">Internship</span>
+                </div>
+                <ul class="exp-list">
+                    <li class="reveal-up delay-2">Designed LSTM-based time-series models for multi-horizon
+                        cryptocurrency forecasting with <strong>MAE as low as 0.005–0.01</strong> and <strong>R² up to
+                            0.99</strong> on short-horizon predictions</li>
+                    <li class="reveal-up delay-3">Deployed models via <strong>FastAPI</strong> + React frontend for
+                        real-time predictions and visualization</li>
+                    <li class="reveal-up delay-4">Implemented background retraining pipelines using
+                        <strong>Celery</strong> and <strong>Redis</strong> for automated accuracy tracking
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Projects</span>
+                <h2 class="section-title">What I've Built</h2>
+                <p class="section-desc">Systems focused on real-world impact, not toy demos.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Drowsiness Detection -->
+                <article class="project-card reveal-up delay-1">
+                    <div class="project-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">Drowsiness Detection</h3>
+                        <a href="https://github.com/Ayuga01" target="_blank" rel="noopener" class="project-link"
+                            aria-label="View on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="project-problem">Real-time driver fatigue detection</p>
+                    <p class="project-solution">Built CV system using Eye Aspect Ratio (EAR) and facial landmark
+                        tracking. Optimized blink-duration thresholds for safety-critical detection with minimal false
+                        negatives.</p>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>dlib</span>
+                        <span>Computer Vision</span>
+                    </div>
+                </article>
+
+                <!-- PageForge -->
+                <article class="project-card reveal-up delay-2">
+                    <div class="project-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="4 17 10 11 4 5"></polyline>
+                            <line x1="12" y1="19" x2="20" y2="19"></line>
+                        </svg>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">PageForge</h3>
+                        <a href="https://github.com/Ayuga01" target="_blank" rel="noopener" class="project-link"
+                            aria-label="View on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="project-problem">Natural language → production website</p>
+                    <p class="project-solution">CLI agent that converts prompts into complete websites using prompt
+                        chaining. Implemented OS-aware error handling, reducing project setup time by
+                        <strong>40%</strong>.
+                    </p>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>CLI</span>
+                        <span>LLM</span>
+                        <span>Prompt Engineering</span>
+                    </div>
+                </article>
+
+                <!-- Voxen -->
+                <article class="project-card reveal-up delay-3">
+                    <div class="project-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </div>
+                    <div class="project-header">
+                        <h3 class="project-title">Voxen</h3>
+                        <a href="https://github.com/Ayuga01" target="_blank" rel="noopener" class="project-link"
+                            aria-label="View on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
+                    <p class="project-problem">Hands-free AI assistant</p>
+                    <p class="project-solution">Voice-based assistant using SpeechRecognition + Gemini API for
+                        real-time, context-aware responses. Enabled multi-command conversational sessions.</p>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>Gemini API</span>
+                        <span>Speech Recognition</span>
+                        <span>pyttsx3</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Skills</span>
+                <h2 class="section-title">Tech Stack</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category reveal-up delay-1">
+                    <h3 class="skill-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        Languages
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up delay-2">
+                    <h3 class="skill-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                        ML & AI
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LSTM</span>
+                        <span class="skill-tag">Computer Vision</span>
+                        <span class="skill-tag">ML Pipelines</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up delay-3">
+                    <h3 class="skill-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                        Frameworks
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">FastAPI</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal-up delay-4">
+                    <h3 class="skill-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                            <rect x="9" y="9" width="6" height="6"></rect>
+                            <line x1="9" y1="1" x2="9" y2="4"></line>
+                            <line x1="15" y1="1" x2="15" y2="4"></line>
+                            <line x1="9" y1="20" x2="9" y2="23"></line>
+                            <line x1="15" y1="20" x2="15" y2="23"></line>
+                            <line x1="20" y1="9" x2="23" y2="9"></line>
+                            <line x1="20" y1="14" x2="23" y2="14"></line>
+                            <line x1="1" y1="9" x2="4" y2="9"></line>
+                            <line x1="1" y1="14" x2="4" y2="14"></line>
+                        </svg>
+                        Systems & Tools
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">Celery</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section achievements" id="achievements">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Achievements</span>
+                <h2 class="section-title">Recognition</h2>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card reveal-up delay-1">
+                    <div class="achievement-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Amazon ML Summer School 2025</h3>
+                        <p>Selected for Amazon's flagship ML program for top students in India — deep learning, NLP,
+                            computer vision, and probabilistic models.</p>
+                    </div>
+                </div>
+                <div class="achievement-card reveal-up delay-2">
+                    <div class="achievement-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>TCS CodeVita Season 13</h3>
+                        <p>Cleared Round 1, qualifying among top performers in one of India's largest competitive
+                            programming contests.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section class="section github" id="github">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-label">Open Source</span>
+                <h2 class="section-title">GitHub</h2>
+                <p class="section-desc">CLI agents, ML systems, and applied AI tools.</p>
+            </div>
+
+            <div class="github-grid">
+                <a href="https://github.com/Ayuga01/drowsiness-detection" target="_blank" rel="noopener"
+                    class="github-card reveal-up delay-1">
+                    <div class="github-card-header">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z">
+                            </path>
+                        </svg>
+                        <span class="github-repo-name">drowsiness-detection</span>
+                    </div>
+                    <p class="github-repo-desc">Real-time CV-based driver fatigue detection system</p>
+                    <span class="github-lang">Python</span>
+                </a>
+
+                <a href="https://github.com/Ayuga01/pageforge" target="_blank" rel="noopener"
+                    class="github-card reveal-up delay-2">
+                    <div class="github-card-header">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z">
+                            </path>
+                        </svg>
+                        <span class="github-repo-name">pageforge</span>
+                    </div>
+                    <p class="github-repo-desc">LLM-powered CLI website generator with prompt chaining</p>
+                    <span class="github-lang">Python</span>
+                </a>
+
+                <a href="https://github.com/Ayuga01/voxen" target="_blank" rel="noopener"
+                    class="github-card reveal-up delay-3">
+                    <div class="github-card-header">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z">
+                            </path>
+                        </svg>
+                        <span class="github-repo-name">voxen</span>
+                    </div>
+                    <p class="github-repo-desc">Voice-based AI assistant with Gemini integration</p>
+                    <span class="github-lang">Python</span>
+                </a>
+            </div>
+
+            <div class="github-cta reveal-up delay-4">
+                <a href="https://github.com/Ayuga01" target="_blank" rel="noopener" class="btn btn-secondary">
+                    View All Repositories
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="mailto:ayushgupta040616@gmail.com">Email</a>
+                    <a href="https://github.com/Ayuga01" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ayush-gupta-1ba1122a5/" target="_blank"
+                        rel="noopener">LinkedIn</a>
+                    <a href="https://leetcode.com/u/ayuga01/" target="_blank" rel="noopener">LeetCode</a>
+                </div>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
